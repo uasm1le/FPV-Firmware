@@ -1,0 +1,23 @@
+V39.44.27-2026.12
+
+New Features
+1. Added support for new VRX hardware revisions.
+
+Fixes & Optimizations
+1. Infrared distance sensor is disabled by default.
+2. Removed the AutoPower option from Repeater Mode.
+3. Updated the default channels to comply with new national regulations: 5735, 5770, and 5805.
+4. Optimized the Repeater Mode UI.
+5. Fixed an issue that caused wireless disconnection when switching channels in High Bitrate Mode.
+6. Fixed an issue where the frequency channel could change after restarting the air unit in Standard Bitrate Mode with frequency hopping disabled.
+7. Fixed an issue that caused wireless disconnection when switching from High Bitrate Mode back to Standard Bitrate Mode after enabling or disabling Distance Measurement Mode.
+8. Fixed an issue with receiver channel offset in Repeater Mode.
+9. Fixed an issue where channel frequencies could not be configured when switching to Repeater Mode after enabling frequency hopping in Normal Mode.
+10. Fixed intermittent connection issues between the repeater, air unit, and receiver unit.
+11. Fixed an issue where the repeater status LED did not change when the connection was lost.
+12. Fixed an issue where exposure and white balance settings were not synchronized with the receiver unit.
+13. Fixed the head tracking control latency introduced in firmware version 39.44.20.
+14. Fixed other known issues.
+
+WARNING!!!
+Goggles X from new batches manufactured since January 2025 contain new DDR memory(Same performance). DO NOT DOWNGRADE THE FIRMWARE BELOW 38.44.13! Permanent damage (bricking) will occur!

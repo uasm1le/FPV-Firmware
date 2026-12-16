@@ -1,0 +1,96 @@
+# 7" дедкет, профіль 0. Менше затримки, ніж у престарті.
+# Прибрані обидва фіксовані режекторні. Гіроскоп PT1 динамічний, другий lowpass вимкнений.
+# Фільтр D один, динамічний. Другий фільтр D і yaw lowpass вимкнені.
+# Feedforward увімкнений, згладжування менше, щоб стік не відчувався із запізненням.
+# RPM-фільтр лишається: для 7" мінімум опущений до 60 Гц.
+# Слайдери вимкнені, щоб додаток їх не перерахував.
+# Рейти, порти, моди і OSD не чіпає.
+# Пропелери зняті. Якщо після ховера мотори гарячі, накати файл pid-filter-standart.txt.
+
+batch start
+
+set simplified_gyro_filter = OFF
+set simplified_gyro_filter_multiplier = 100
+set gyro_lpf1_type = PT1
+set gyro_lpf1_static_hz = 0
+set gyro_lpf1_dyn_min_hz = 250
+set gyro_lpf1_dyn_max_hz = 500
+set gyro_lpf1_dyn_expo = 5
+set gyro_lpf2_type = PT1
+set gyro_lpf2_static_hz = 0
+set gyro_notch1_hz = 0
+set gyro_notch1_cutoff = 0
+set gyro_notch2_hz = 0
+set gyro_notch2_cutoff = 0
+set dyn_notch_count = 2
+set dyn_notch_q = 500
+set dyn_notch_min_hz = 70
+set dyn_notch_max_hz = 450
+
+set rpm_filter_harmonics = 3
+set rpm_filter_weights = 100,100,100
+set rpm_filter_q = 500
+set rpm_filter_min_hz = 60
+set rpm_filter_fade_range_hz = 50
+set rpm_filter_lpf_hz = 150
+
+profile 0
+
+set profile_name = 7deadcat
+set simplified_pids_mode = OFF
+set simplified_dterm_filter = OFF
+set simplified_dterm_filter_multiplier = 100
+
+set dterm_lpf1_type = PT1
+set dterm_lpf1_static_hz = 0
+set dterm_lpf1_dyn_min_hz = 120
+set dterm_lpf1_dyn_max_hz = 220
+set dterm_lpf1_dyn_expo = 5
+set dterm_lpf2_type = PT1
+set dterm_lpf2_static_hz = 0
+set dterm_notch_hz = 0
+set dterm_notch_cutoff = 0
+set yaw_lowpass_hz = 0
+
+set p_pitch = 56
+set i_pitch = 90
+set d_pitch = 40
+set f_pitch = 145
+set p_roll = 52
+set i_roll = 85
+set d_roll = 36
+set f_roll = 140
+set p_yaw = 50
+set i_yaw = 90
+set d_yaw = 0
+set f_yaw = 140
+set d_max_roll = 46
+set d_max_pitch = 50
+set d_max_yaw = 0
+set d_max_gain = 30
+set d_max_advance = 20
+
+set anti_gravity_gain = 80
+set iterm_relax = RP
+set iterm_relax_type = SETPOINT
+set iterm_relax_cutoff = 20
+set throttle_boost = 5
+set feedforward_transition = 0
+set feedforward_averaging = OFF
+set feedforward_smooth_factor = 35
+set feedforward_jitter_factor = 7
+set feedforward_boost = 12
+set feedforward_max_rate_limit = 90
+set feedforward_yaw_hold_gain = 15
+set feedforward_yaw_hold_time = 100
+set dyn_idle_min_rpm = 35
+set tpa_mode = D
+set tpa_rate = 50
+set tpa_breakpoint = 1400
+set tpa_low_rate = 20
+set tpa_low_breakpoint = 1050
+set tpa_low_always = OFF
+
+profile 0
+
+save
